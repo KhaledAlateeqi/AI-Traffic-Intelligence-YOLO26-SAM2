@@ -1,0 +1,7 @@
+ultralytics
+supervision
+trackers
+opencv-python
+pandas
+torch
+numpy
